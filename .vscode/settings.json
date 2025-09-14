@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "httpbin": {
+      "command": "D:/Git Project/Cousera/e2e_llm/.venv/Scripts/python.exe",
+      "args": ["d:/Git Project/Cousera/e2e_llm/mcp/mcp_server.py"],
+      "transport": "streamable-http",
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  }
+}
